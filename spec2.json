@@ -1,0 +1,32 @@
+{
+  "unit_id": "string_analysis",
+  "description": "Analyze a string to count length, words, and vowels",
+  "language": "php",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "input": { "type": "string" }
+    },
+    "required": ["input"]
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "length": { "type": "integer" },
+      "words": { "type": "integer" },
+      "vowel_count": { "type": "integer" }
+    },
+    "required": ["length", "words", "vowel_count"]
+  },
+  "test_case": {
+    "input": { "input": "hello world" },
+    "expected_output": {
+      "length": 11,
+      "words": 2,
+      "vowel_count": 3
+    }
+  }
+}
+
+
+
